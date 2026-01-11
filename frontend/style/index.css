@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background: #09071b;
+    color: white;
+}
+
+nav {
+    width: 100;
+    padding: 1rem 5%;
+    background: rgba(255, 255, 255, 0.05);
+    border-bottom: 1 px solid rgba(255, 255, 255, 0.01);
+    backdrop-filter: blur(15px);
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.img_logo {
+    font-size: 1.9rem;
+    font-weight: 750;
+    color: #09071b;
+    letter-spacing: 1px;
+    margin-right: auto;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.58rem;
+    margin-right: auto;
+}
+
+.nav-links li a {
+    position: relative;
+    font-size: 1.2rem;
+    font-weight: 650;
+    text-decoration: none;
+    color: white;
+}
+
+.nav-links li a:hover {
+    color: cyan;
+    text-shadow: 0 0 10px;
+}
+
+.btns {
+    display: flex;
+}
+
+.btn {
+    padding: 0.5rem 1.5rem;
+    border-radius: 20px;
+    font-weight: 400;
+    font-size: 1.0rem;
+    background: #edecf5;
+    box-shadow: 0 0 15px #106e7d;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #035d6b;
+    box-shadow: #106e7d;
+}
+
+.top {
+    background: #0e1778;
+    height: 30pc;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.mid {
+    background: #1c0e8a;
+    width: auto;
+    display: flex;
+    height: 15pc;
+    gap: 3pc;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.midi {
+    background-color: rgb(7, 9, 61);
+    height: 13pc;
+    width: 23pc;
+    border-radius: 20px;
+    text-align: center;
+    margin-top: 5pc;
+    margin-bottom: 5pc;
+}
+
+.midi:hover {
+    box-shadow: 0 0 22px;
+    background: rgb(45, 33, 168);
+    transform: translateY(-10px);
+}
+
+.mrk-cont {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background:#130d47;
+}
+.box{
+    
+    height: 20pc;
+    width: auto;
+    display: flex;
+    
+}
