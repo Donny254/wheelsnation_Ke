@@ -103,18 +103,28 @@ nav {
     transform: translateY(-10px);
 }
 
-.mrk-cont {
+#mrk-cont {
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    display: flex;
-    align-items: center;
+    display: block;
+    align-items: stretch;
     justify-content: center;
     text-align: center;
-    background:#130d47;
-}
-.box{
-    
-    height: 20pc;
+    background: #79db9a;
+    height: auto;
     width: auto;
-    display: flex;
-    
+    margin-top: 5pc;
+    padding-top: 5pc;
 }
+#mrk-cont div{
+    height: 5pc;
+    margin: 5px;
+    border: 3px;
+    background: #0e6f06;
+    margin-top: 15px;
+}
+.bottom{
+    display: flex;
+height: 10pc;
+background: #106e7d;
+}
+
